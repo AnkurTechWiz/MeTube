@@ -4,7 +4,8 @@ import React from "react";
 import Link from "next/link";
 import { useSession, signOut } from "next-auth/react";
 import Avatar from "@/components/Avatar";
-import { Play, LogOut, LogIn, UserPlus, Upload, Film } from "lucide-react";
+import Logo from "@/components/Logo";
+import { LogOut, LogIn, UserPlus, Upload, Film } from "lucide-react";
 
 export default function Header() {
   const { data: session, status } = useSession();
@@ -14,21 +15,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 backdrop-blur-md bg-[#0f0f11]/85 border-b border-[#27272a]/60">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
         {/* Logo */}
-        <Link
-          href="/"
-          className="flex items-center gap-2 group transition-transform active:scale-95 shrink-0"
-        >
-          <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-rose-600 to-rose-500 flex items-center justify-center shadow-lg shadow-rose-600/25 group-hover:shadow-rose-600/40 transition-shadow">
-            <Play className="w-4 h-4 sm:w-5 sm:h-5 text-white fill-white ml-0.5" />
-          </div>
-          <span className="font-extrabold text-base sm:text-xl tracking-tight text-white">
-            Me<span className="text-rose-500">Tube</span>
-          </span>
-          <span className="text-sm hidden sm:inline ml-1 font-medium">
-            <span className="text-gray-400">by </span>
-            <span className="text-rose-500 font-semibold">Ankur</span>
-          </span>
-        </Link>
+        <Logo size="md" withAuthor={true} href="/" />
 
         {/* Right navigation / User profile */}
         <div className="flex items-center gap-1.5 sm:gap-3">

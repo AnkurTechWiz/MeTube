@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" fill="none">
+  <defs>
+    <linearGradient id="logoRoseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="50%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#e11d48" />
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="logoShadow" x="-10%" y="-10%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#e11d48" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <!-- Logo Mark Icon -->
+  <g transform="translate(6, 6)">
+    <rect width="52" height="52" rx="15" fill="url(#logoRoseGradient)" filter="url(#logoShadow)" />
+    <rect width="52" height="26" rx="15" fill="url(#sheen)" />
+    <path d="M22 17.2C22 15.6 23.8 14.6 25.2 15.4L39.8 24.6C41.1 25.4 41.1 27.4 39.8 28.2L25.2 37.4C23.8 38.2 22 37.2 22 35.6V17.2Z" fill="#ffffff" />
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="72" y="38" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="28" fill="#ffffff" letter-spacing="-0.03em">
+    Me<tspan fill="#f43f5e">Tube</tspan>
+  </text>
+  
+  <!-- Subtitle Tag -->
+  <text x="74" y="52" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="11" fill="#71717a" letter-spacing="0.02em">
+    by <tspan fill="#fb7185" font-weight="600">Ankur</tspan>
+  </text>
+</svg>

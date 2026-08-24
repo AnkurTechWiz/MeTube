@@ -8,6 +8,12 @@ export const metadata: Metadata = {
   title: "MeTube — Minimal Video Streaming Platform",
   description:
     "A clean, minimal video watching platform with fast playback and simple authentication.",
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({

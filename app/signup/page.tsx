@@ -4,7 +4,8 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { signIn } from "next-auth/react";
-import { Play, Lock, Mail, User, Loader2, AlertCircle, ArrowRight } from "lucide-react";
+import Logo from "@/components/Logo";
+import { Lock, Mail, User, Loader2, AlertCircle, ArrowRight } from "lucide-react";
 
 export default function SignupPage() {
   const router = useRouter();
@@ -78,8 +79,8 @@ export default function SignupPage() {
       <div className="w-full max-w-md bg-zinc-900/60 border border-zinc-800/80 rounded-3xl p-6 sm:p-8 backdrop-blur-xl shadow-2xl">
         {/* Header */}
         <div className="flex flex-col items-center text-center mb-8">
-          <div className="w-12 h-12 rounded-2xl bg-rose-600 flex items-center justify-center shadow-lg shadow-rose-600/30 mb-4">
-            <Play className="w-6 h-6 text-white fill-white ml-0.5" />
+          <div className="mb-4">
+            <Logo size="lg" iconOnly={true} href={null} />
           </div>
           <h1 className="text-2xl font-bold text-white tracking-tight">
             Create an Account
